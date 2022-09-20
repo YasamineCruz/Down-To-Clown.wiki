@@ -3,14 +3,12 @@ Welcome to the API-project wiki!
 
 ## Authenticate Me
 
-***
 * Login/Logout
 * Sign up
 * Log in as Demo User
 
 ## Groups
 
-***
 
 * Create a Group
 * See all groups
@@ -19,7 +17,6 @@ Welcome to the API-project wiki!
 
 ## Events
 
-***
 
 * Create an Event
 * See all Events for a group
@@ -28,7 +25,6 @@ Welcome to the API-project wiki!
 
 ### API Routes Documentation
 
-***
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
@@ -2104,7 +2100,7 @@ Return events filtered by query parameters.
 
 ### Redux State pseudocode 
 
-`{
+{
     session: {
               user : {
                 id: ''
@@ -2115,8 +2111,4 @@ Return events filtered by query parameters.
                 token: ''
                }
             }
-          
-
-
 }
-`
