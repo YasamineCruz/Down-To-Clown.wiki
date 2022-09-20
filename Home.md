@@ -2100,15 +2100,15 @@ Return events filtered by query parameters.
 
 ### Redux State pseudocode 
 
-{
-    session: {
-              user : {
-                id: ''
-                firstName: '',
-                lastName: '',
-                email: '',
-                username: '',
-                token: ''
-               }
-            }
-}
+`{`
+    `session: {`
+              `user : {`
+                `id: ''`
+                `firstName: '',`
+                `lastName: '',`
+                `email: '',`
+                `username: '',`
+                `token: ''`
+               `}`
+            `}`
+`}`
